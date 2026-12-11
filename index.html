@@ -2,49 +2,118 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>Bienvenue</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4A4A17">
+  <title>La Rustine — atelier vélo participatif et solidaire</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <table class="page" width="980" align="center">
-    <tr>
-      <td colspan="2" class="bandeau">
-        <div class="gros-titre">BIENVENUE SUR LE SITE INTERNET DE L'ASSOCIATION LA RUSTINE !!!</div>
-        <div class="sous-titre">atelier vélo participatif et solidaire - association loi 1901 - depuis 2014</div>
-      </td>
-    </tr>
-    <tr>
-      <td class="colonne-gauche" width="200">
-        <div class="menu-titre">MENU</div>
-        <div><a href="#histoire">Notre histoire</a></div>
-        <div><a href="#occasion">Vélos</a></div>
-        <div><a href="#selle">Remise en selle</a></div>
-        <div><a href="#benevoles">Bénévoles</a></div>
-        <div><a href="#infos">Infos</a></div>
-        <br>
-        <div class="petit">Site réalisé par un bénévole en 2015. Dernière mise à jour : 2017.</div>
-      </td>
-      <td class="colonne-droite">
-        <div class="titre" id="histoire">Notre histoire</div>
-        <p>La Rustine est un atelier vélo participatif et solidaire, créé en 2014 par une bande d'amis cyclistes. C'est une association loi 1901, animée par une trentaine de bénévoles et deux salariés. À La Rustine, on ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même. Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire. Notre objectif : que chacun puisse rouler à vélo, quel que soit son budget, et apprenne à entretenir sa monture.</p>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html" aria-label="La Rustine">
+        <span class="brand-name">La Rustine</span>
+        <span class="brand-description">Atelier vélo participatif et solidaire</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="#occasion">Vélos d'occasion</a>
+        <a href="#infos">Infos</a>
+        <a href="#selle">Remise en selle</a>
+      </nav>
+    </div>
+  </header>
 
-        <div class="titre" id="benevoles">Devenir bénévole</div>
-        <p>Pas besoin d'être expert en mécanique : nous vous formons. Il suffit d'aimer le vélo et le contact. Les bénévoles accueillent les adhérents, montrent les gestes, trient les pièces et préparent les vélos d'occasion. Une réunion d'accueil des nouveaux bénévoles a lieu le premier jeudi du mois, à 19 h, à l'atelier. Pour en savoir plus <a href="#infos">cliquez ici</a>.</p>
+  <main>
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="container intro-content">
+        <h1 id="intro-title">La Rustine</h1>
+        <p>À La Rustine, on ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même.</p>
+        <a class="button" href="infos-pratiques.html">Horaires de l'atelier</a>
 
-        <div class="titre" id="occasion">Vélos d'occasion</div>
+        <div class="quick-info">
+          <article class="quick-card" aria-labelledby="quick-hours-title">
+            <h2 id="quick-hours-title">Horaires de l'atelier</h2>
+            <ul class="plain-list">
+              <li>Mardi : 17 h – 20 h</li>
+              <li>Jeudi : 17 h – 20 h</li>
+              <li>Samedi : 10 h – 13 h et 14 h – 18 h</li>
+              <li>Lundi, mercredi, vendredi et dimanche : fermé</li>
+            </ul>
+          </article>
+          <article class="quick-card" aria-labelledby="quick-visit-title">
+            <h2 id="quick-visit-title">Première visite</h2>
+            <p>Première visite : gratuite, pour découvrir l'atelier.</p>
+            <p>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €.</p>
+            <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+          </article>
+          <article class="quick-card" aria-labelledby="quick-address-title">
+            <h2 id="quick-address-title">Nous trouver</h2>
+            <address>12 rue du Moyeu<br>44000 Nantes</address>
+            <p>Garage à vélos devant l'atelier.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="content-section" id="occasion" aria-labelledby="occasion-title">
+        <h2 id="occasion-title">Vélos d'occasion</h2>
         <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
+      </section>
 
-        <div class="titre" id="selle">Remise en selle</div>
-        <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville. Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone (<a href="#infos">cliquez ici</a>).</p>
+      <section class="content-section" id="infos" aria-labelledby="infos-title">
+        <h2 id="infos-title">Infos</h2>
+        <div class="info-grid">
+          <article class="info-card" aria-labelledby="hours-title">
+            <h3 id="hours-title">Horaires de l'atelier</h3>
+            <ul class="plain-list">
+              <li>Mardi : 17 h – 20 h</li>
+              <li>Jeudi : 17 h – 20 h</li>
+              <li>Samedi : 10 h – 13 h et 14 h – 18 h</li>
+              <li>Lundi, mercredi, vendredi et dimanche : fermé</li>
+            </ul>
+            <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+          </article>
 
-        <div class="titre" id="infos">Infos</div>
-        <p class="petit">L'atelier est ouvert le mardi de 17 h à 20 h, le jeudi de 17 h à 20 h et le samedi de 10 h à 13 h et de 14 h à 18 h (fermé les autres jours). Pas besoin de rendez-vous : venez avec votre vélo. Adhésion annuelle : 15 € (tarif réduit étudiants et demandeurs d'emploi : 8 €). Première visite gratuite. Pièces d'occasion à prix libre, pièces neuves à prix coûtant. L'adhésion donne accès à l'atelier toute l'année, à tous les horaires d'ouverture. Adresse : 12 rue du Moyeu, 44000 Nantes. Mail : bonjour@larustine.example. Téléphone : 02 40 00 00 00. Garage à vélos devant l'atelier.</p>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" class="pied">© La Rustine 2015 - tous droits réservés</td>
-    </tr>
-  </table>
-  <script src="js/main.js"></script>
+          <article class="info-card" aria-labelledby="prices-title">
+            <h3 id="prices-title">Tarifs</h3>
+            <ul class="plain-list">
+              <li>Première visite : gratuite, pour découvrir l'atelier</li>
+              <li>Adhésion annuelle : 15 €</li>
+              <li>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €</li>
+              <li>Pièces d'occasion : prix libre</li>
+              <li>Pièces neuves : à prix coûtant</li>
+            </ul>
+            <p>L'adhésion donne accès à l'atelier toute l'année, à tous les horaires d'ouverture.</p>
+          </article>
+
+          <article class="info-card" aria-labelledby="help-title">
+            <h3 id="help-title">À La Rustine</h3>
+            <p>Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire.</p>
+          </article>
+
+          <article class="info-card" aria-labelledby="find-title">
+            <h3 id="find-title">Nous trouver</h3>
+            <address>12 rue du Moyeu<br>44000 Nantes</address>
+            <p><a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a><br>
+              <a href="tel:+33240000000">02 40 00 00 00</a>
+            </p>
+            <p>Garage à vélos devant l'atelier.</p>
+          </article>
+        </div>
+        <p class="info-link"><a class="text-link" href="infos-pratiques.html">Horaires de l'atelier</a></p>
+      </section>
+
+      <section class="content-section" id="selle" aria-labelledby="selle-title">
+        <h2 id="selle-title">Remise en selle</h2>
+        <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville. Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>La Rustine — atelier vélo participatif et solidaire</p>
+    </div>
+  </footer>
 </body>
 </html>
