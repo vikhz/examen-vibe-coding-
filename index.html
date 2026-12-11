@@ -14,7 +14,7 @@
         <span class="brand-name">La Rustine</span>
         <span class="brand-description">Atelier vélo participatif et solidaire</span>
       </a>
-      <nav class="site-nav">
+      <nav class="site-nav" aria-label="Navigation principale">
         <a href="#occasion">Vélos d'occasion</a>
         <a href="#infos">Infos</a>
         <a href="#selle">Remise en selle</a>
@@ -22,67 +22,92 @@
     </div>
   </header>
 
-  <main class="container">
+  <main>
     <section class="intro" aria-labelledby="intro-title">
-      <h1 id="intro-title">La Rustine</h1>
-      <p>À La Rustine, on ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même. Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire.</p>
-      <a class="button" href="infos-pratiques.html">Horaires, tarifs et adresse</a>
-    </section>
+      <div class="container intro-content">
+        <h1 id="intro-title">La Rustine</h1>
+        <p>À La Rustine, on ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même.</p>
+        <a class="button" href="infos-pratiques.html">Horaires de l'atelier</a>
 
-    <section class="content-section" id="occasion" aria-labelledby="occasion-title">
-      <h2 id="occasion-title">Vélos d'occasion</h2>
-      <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
-    </section>
-
-    <section class="content-section info-section" id="infos" aria-labelledby="infos-title">
-      <h2 id="infos-title">Infos</h2>
-      <div class="info-grid">
-        <article class="info-card" aria-labelledby="horaires-title">
-          <h3 id="horaires-title">Horaires de l'atelier</h3>
-          <ul class="plain-list">
-            <li>Mardi : 17 h – 20 h</li>
-            <li>Jeudi : 17 h – 20 h</li>
-            <li>Samedi : 10 h – 13 h et 14 h – 18 h</li>
-            <li>Lundi, mercredi, vendredi et dimanche : fermé</li>
-          </ul>
-          <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
-        </article>
-
-        <article class="info-card" aria-labelledby="tarifs-title">
-          <h3 id="tarifs-title">Tarifs</h3>
-          <ul class="plain-list">
-            <li>Première visite : gratuite, pour découvrir l'atelier</li>
-            <li>Adhésion annuelle : 15 €</li>
-            <li>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €</li>
-            <li>Pièces d'occasion : prix libre</li>
-            <li>Pièces neuves : à prix coûtant</li>
-          </ul>
-          <p>L'adhésion donne accès à l'atelier toute l'année, à tous les horaires d'ouverture.</p>
-        </article>
-
-        <article class="info-card" aria-labelledby="reparation-title">
-          <h3 id="reparation-title">À La Rustine</h3>
-          <p>On ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même. Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire.</p>
-        </article>
-
-        <article class="info-card" aria-labelledby="trouver-title">
-          <h3 id="trouver-title">Nous trouver</h3>
-          <address>
-            12 rue du Moyeu<br>
-            44000 Nantes
-          </address>
-          <p><a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a><br>
-          <a href="tel:+33240000000">02 40 00 00 00</a></p>
-          <p>Garage à vélos devant l'atelier.</p>
-        </article>
+        <div class="quick-info">
+          <article class="quick-card" aria-labelledby="quick-hours-title">
+            <h2 id="quick-hours-title">Horaires de l'atelier</h2>
+            <ul class="plain-list">
+              <li>Mardi : 17 h – 20 h</li>
+              <li>Jeudi : 17 h – 20 h</li>
+              <li>Samedi : 10 h – 13 h et 14 h – 18 h</li>
+              <li>Lundi, mercredi, vendredi et dimanche : fermé</li>
+            </ul>
+          </article>
+          <article class="quick-card" aria-labelledby="quick-visit-title">
+            <h2 id="quick-visit-title">Première visite</h2>
+            <p>Première visite : gratuite, pour découvrir l'atelier.</p>
+            <p>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €.</p>
+            <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+          </article>
+          <article class="quick-card" aria-labelledby="quick-address-title">
+            <h2 id="quick-address-title">Nous trouver</h2>
+            <address>12 rue du Moyeu<br>44000 Nantes</address>
+            <p>Garage à vélos devant l'atelier.</p>
+          </article>
+        </div>
       </div>
-      <p class="info-link"><a class="text-link" href="infos-pratiques.html">Horaires, tarifs et adresse</a></p>
     </section>
 
-    <section class="content-section" id="selle" aria-labelledby="selle-title">
-      <h2 id="selle-title">Remise en selle</h2>
-      <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville. Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone.</p>
-    </section>
+    <div class="container">
+      <section class="content-section" id="occasion" aria-labelledby="occasion-title">
+        <h2 id="occasion-title">Vélos d'occasion</h2>
+        <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
+      </section>
+
+      <section class="content-section" id="infos" aria-labelledby="infos-title">
+        <h2 id="infos-title">Infos</h2>
+        <div class="info-grid">
+          <article class="info-card" aria-labelledby="hours-title">
+            <h3 id="hours-title">Horaires de l'atelier</h3>
+            <ul class="plain-list">
+              <li>Mardi : 17 h – 20 h</li>
+              <li>Jeudi : 17 h – 20 h</li>
+              <li>Samedi : 10 h – 13 h et 14 h – 18 h</li>
+              <li>Lundi, mercredi, vendredi et dimanche : fermé</li>
+            </ul>
+            <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+          </article>
+
+          <article class="info-card" aria-labelledby="prices-title">
+            <h3 id="prices-title">Tarifs</h3>
+            <ul class="plain-list">
+              <li>Première visite : gratuite, pour découvrir l'atelier</li>
+              <li>Adhésion annuelle : 15 €</li>
+              <li>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €</li>
+              <li>Pièces d'occasion : prix libre</li>
+              <li>Pièces neuves : à prix coûtant</li>
+            </ul>
+            <p>L'adhésion donne accès à l'atelier toute l'année, à tous les horaires d'ouverture.</p>
+          </article>
+
+          <article class="info-card" aria-labelledby="help-title">
+            <h3 id="help-title">À La Rustine</h3>
+            <p>Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire.</p>
+          </article>
+
+          <article class="info-card" aria-labelledby="find-title">
+            <h3 id="find-title">Nous trouver</h3>
+            <address>12 rue du Moyeu<br>44000 Nantes</address>
+            <p><a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a><br>
+              <a href="tel:+33240000000">02 40 00 00 00</a>
+            </p>
+            <p>Garage à vélos devant l'atelier.</p>
+          </article>
+        </div>
+        <p class="info-link"><a class="text-link" href="infos-pratiques.html">Horaires de l'atelier</a></p>
+      </section>
+
+      <section class="content-section" id="selle" aria-labelledby="selle-title">
+        <h2 id="selle-title">Remise en selle</h2>
+        <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville. Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone.</p>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
